@@ -1,9 +1,9 @@
 class PiAgent < Formula
   desc "Self-hosted local AI workspace"
   homepage "https://github.com/qschen86/pi-agent"
-  url "https://github.com/qschen86/pi-agent/releases/download/v0.1.3/pi-agent-0.1.3-macos-arm64.tar.gz"
-  version "0.1.3"
-  sha256 "6d791c5a8db33e74e5692503645eac515c05cbc06e1fa3057547a1316b53e114"
+  url "https://github.com/qschen86/pi-agent/releases/download/v0.1.4/pi-agent-0.1.4-macos-arm64.tar.gz"
+  version "0.1.4"
+  sha256 "df2d91e9cd191a6a68404e4921e2caa52d885e7ca049f41129fa7bb2b4894eb4"
   license "MIT"
 
   depends_on arch: :arm64
